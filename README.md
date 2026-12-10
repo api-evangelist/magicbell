@@ -72,12 +72,35 @@ MagicBell is a multichannel push notification infrastructure platform that enabl
 
 Everything profiled for MagicBell is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/magicbell/](https://apis.io/providers/magicbell/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (27)
 
 - [MagicBell REST API v1](https://apis.io/apis/magicbell/rest-api-v1/) — The legacy MagicBell REST API (v1) for notification delivery, user management, and channel configuration. Supports API key and user external ID based…
 - [MagicBell Integrations API](https://apis.io/apis/magicbell/magicbell-integrations-api/) — The integrations API from MagicBell — 42 operation(s) for integrations.
-- [MagicBell Project API](https://apis.io/apis/magicbell/magicbell-project-api/) — The project API from MagicBell — 52 operation(s) for project.
-- [MagicBell User API](https://apis.io/apis/magicbell/magicbell-user-api/) — The user API from MagicBell — 20 operation(s) for user.
+- [MagicBell Apns API](https://apis.io/apis/magicbell/magicbell-apns-api/) — The apns API from MagicBell — 1 operation(s) for apns.
+- [MagicBell Broadcasts API](https://apis.io/apis/magicbell/magicbell-broadcasts-api/) — The Broadcasts API from MagicBell — 2 operation(s) for broadcasts.
+- [MagicBell Channels API](https://apis.io/apis/magicbell/magicbell-channels-api/) — The Channels API from MagicBell — 3 operation(s) for channels.
+- [MagicBell Events API](https://apis.io/apis/magicbell/magicbell-events-api/) — The Events API from MagicBell — 2 operation(s) for events.
+- [MagicBell Eventsource API](https://apis.io/apis/magicbell/magicbell-eventsource-api/) — The eventsource API from MagicBell — 1 operation(s) for eventsource.
+- [MagicBell Expo API](https://apis.io/apis/magicbell/magicbell-expo-api/) — The expo API from MagicBell — 1 operation(s) for expo.
+- [MagicBell Fcm API](https://apis.io/apis/magicbell/magicbell-fcm-api/) — The fcm API from MagicBell — 1 operation(s) for fcm.
+- [MagicBell GitHub API](https://apis.io/apis/magicbell/magicbell-github-api/) — The github API from MagicBell — 1 operation(s) for github.
+- [MagicBell In App API](https://apis.io/apis/magicbell/magicbell-in-app-api/) — The in_app API from MagicBell — 4 operation(s) for in_app.
+- [MagicBell Inbox API](https://apis.io/apis/magicbell/magicbell-inbox-api/) — The inbox API from MagicBell — 3 operation(s) for inbox.
+- [MagicBell Magicbell Slackbot API](https://apis.io/apis/magicbell/magicbell-magicbell-slackbot-api/) — The magicbell_slackbot API from MagicBell — 4 operation(s) for magicbell_slackbot.
+- [MagicBell Mailgun API](https://apis.io/apis/magicbell/magicbell-mailgun-api/) — The mailgun API from MagicBell — 1 operation(s) for mailgun.
+- [MagicBell Mobile Push API](https://apis.io/apis/magicbell/magicbell-mobile-push-api/) — The mobile_push API from MagicBell — 12 operation(s) for mobile_push.
+- [MagicBell Notifications API](https://apis.io/apis/magicbell/magicbell-notifications-api/) — The Notifications API from MagicBell — 11 operation(s) for notifications.
+- [MagicBell Ping Email API](https://apis.io/apis/magicbell/magicbell-ping-email-api/) — The ping_email API from MagicBell — 1 operation(s) for ping_email.
+- [MagicBell Sendgrid API](https://apis.io/apis/magicbell/magicbell-sendgrid-api/) — The sendgrid API from MagicBell — 1 operation(s) for sendgrid.
+- [MagicBell Ses API](https://apis.io/apis/magicbell/magicbell-ses-api/) — The ses API from MagicBell — 1 operation(s) for ses.
+- [MagicBell Slack API](https://apis.io/apis/magicbell/magicbell-slack-api/) — The slack API from MagicBell — 12 operation(s) for slack.
+- [MagicBell Smtp API](https://apis.io/apis/magicbell/magicbell-smtp-api/) — The smtp API from MagicBell — 1 operation(s) for smtp.
+- [MagicBell Stripe API](https://apis.io/apis/magicbell/magicbell-stripe-api/) — The stripe API from MagicBell — 1 operation(s) for stripe.
+- [MagicBell Teams API](https://apis.io/apis/magicbell/magicbell-teams-api/) — The teams API from MagicBell — 4 operation(s) for teams.
+- [MagicBell Twilio API](https://apis.io/apis/magicbell/magicbell-twilio-api/) — The twilio API from MagicBell — 1 operation(s) for twilio.
+- [MagicBell Users API](https://apis.io/apis/magicbell/magicbell-users-api/) — The Users API from MagicBell — 2 operation(s) for users.
+- [MagicBell Web Push API](https://apis.io/apis/magicbell/magicbell-web-push-api/) — The web_push API from MagicBell — 7 operation(s) for web_push.
+- [MagicBell Workflows API](https://apis.io/apis/magicbell/magicbell-workflows-api/) — The Workflows API from MagicBell — 5 operation(s) for workflows.
 
 ### Published properties
 
@@ -87,23 +110,38 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Magicbell Agentic Access](https://apis.io/agentic-access/magicbell/magicbell-agentic-access/)
+- [MagicBell Agentic Access](https://apis.io/agentic-access/magicbell/magicbell-agentic-access/)
 
-#### JSON Schema (11)
+#### JSON Schema (78)
 
 The data models the API reads and writes.
 
 - [AccessToken](https://apis.io/schemas/magicbell/magicbell-accesstoken/)
+- [APNSConfigCollection](https://apis.io/schemas/magicbell/magicbell-apnsconfig-collection/)
+- [APNSConfigPayload](https://apis.io/schemas/magicbell/magicbell-apnsconfig-payload/)
 - [APNSToken](https://apis.io/schemas/magicbell/magicbell-apnstoken/)
+- [APNSTokenCollection](https://apis.io/schemas/magicbell/magicbell-apnstoken-collection/)
+- [APNSTokenPayload](https://apis.io/schemas/magicbell/magicbell-apnstoken-payload/)
 - [Broadcast](https://apis.io/schemas/magicbell/magicbell-broadcast/)
+- [BroadcastCollection](https://apis.io/schemas/magicbell/magicbell-broadcast-collection/)
+- [CategoryDeliveryConfig](https://apis.io/schemas/magicbell/magicbell-category-delivery-config/)
+- [CountResponse](https://apis.io/schemas/magicbell/magicbell-count-response/)
+- [CreateRunResponse](https://apis.io/schemas/magicbell/magicbell-create-run-response/)
+- [DiscardResult](https://apis.io/schemas/magicbell/magicbell-discard-result/)
 - [Event](https://apis.io/schemas/magicbell/magicbell-event/)
+- [EventCollection](https://apis.io/schemas/magicbell/magicbell-event-collection/)
+- [EventSourceConfigCollection](https://apis.io/schemas/magicbell/magicbell-event-source-config-collection/)
+- [EventSourceConfigPayload](https://apis.io/schemas/magicbell/magicbell-event-source-config-payload/)
+- [ExecuteWorkflowRequest](https://apis.io/schemas/magicbell/magicbell-execute-workflow-request/)
+- [ExpoConfigCollection](https://apis.io/schemas/magicbell/magicbell-expo-config-collection/)
+- [ExpoConfigPayload](https://apis.io/schemas/magicbell/magicbell-expo-config-payload/)
+- [ExpoToken](https://apis.io/schemas/magicbell/magicbell-expo-token/)
+- [FCMConfigCollection](https://apis.io/schemas/magicbell/magicbell-fcmconfig-collection/)
+- [FCMConfigPayload](https://apis.io/schemas/magicbell/magicbell-fcmconfig-payload/)
 - [FCMToken](https://apis.io/schemas/magicbell/magicbell-fcmtoken/)
-- [Integration](https://apis.io/schemas/magicbell/magicbell-integration/)
-- [SlackToken](https://apis.io/schemas/magicbell/magicbell-slacktoken/)
-- [TeamsToken](https://apis.io/schemas/magicbell/magicbell-teamstoken/)
-- [topic](https://apis.io/schemas/magicbell/magicbell-topic/)
-- [user](https://apis.io/schemas/magicbell/magicbell-user/)
-- [WebPushToken](https://apis.io/schemas/magicbell/magicbell-webpushtoken/)
+- [FCMTokenCollection](https://apis.io/schemas/magicbell/magicbell-fcmtoken-collection/)
+- [GetRunResponse](https://apis.io/schemas/magicbell/magicbell-get-run-response/)
+- …and 53 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -121,10 +159,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Magicbell Broadcast Example](https://apis.io/examples/magicbell/magicbell-broadcast-example/)
-- [Magicbell Event Example](https://apis.io/examples/magicbell/magicbell-event-example/)
-- [Magicbell Notification Send Example](https://apis.io/examples/magicbell/magicbell-notification-send-example/)
-- [Magicbell User Example](https://apis.io/examples/magicbell/magicbell-user-example/)
+- [MagicBell Broadcast Example](https://apis.io/examples/magicbell/magicbell-broadcast-example/)
+- [MagicBell Event Example](https://apis.io/examples/magicbell/magicbell-event-example/)
+- [MagicBell Notification Send Example](https://apis.io/examples/magicbell/magicbell-notification-send-example/)
+- [MagicBell User Example](https://apis.io/examples/magicbell/magicbell-user-example/)
 
 #### Collections (27)
 
@@ -157,36 +195,70 @@ Postman and Open Collection request collections.
 - [MagicBell apns twilio API](https://apis.io/collections/magicbell/open-magicbell-twilio-api/)
 - …and 2 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (26)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [MagicBell Apns Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-apns-api-certification-overlay/)
+- [MagicBell Broadcasts Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-broadcasts-api-certification-overlay/)
+- [MagicBell Channels Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-channels-api-certification-overlay/)
+- [MagicBell Events Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-events-api-certification-overlay/)
+- [MagicBell Eventsource Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-eventsource-api-certification-overlay/)
+- [MagicBell Expo Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-expo-api-certification-overlay/)
+- [MagicBell Fcm Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-fcm-api-certification-overlay/)
+- [MagicBell Github Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-github-api-certification-overlay/)
+- [MagicBell In App Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-in-app-api-certification-overlay/)
+- [MagicBell Inbox Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-inbox-api-certification-overlay/)
+- [MagicBell Integrations Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-integrations-api-certification-overlay/)
+- [MagicBell Magicbell Slackbot Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-magicbell-slackbot-api-certification-overlay/)
+- [MagicBell Mailgun Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-mailgun-api-certification-overlay/)
+- [MagicBell Mobile Push Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-mobile-push-api-certification-overlay/)
+- [MagicBell Notifications Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-notifications-api-certification-overlay/)
+- [MagicBell Ping Email Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-ping-email-api-certification-overlay/)
+- [MagicBell Sendgrid Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-sendgrid-api-certification-overlay/)
+- [MagicBell Ses Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-ses-api-certification-overlay/)
+- [MagicBell Slack Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-slack-api-certification-overlay/)
+- [MagicBell Smtp Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-smtp-api-certification-overlay/)
+- [MagicBell Stripe Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-stripe-api-certification-overlay/)
+- [MagicBell Teams Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-teams-api-certification-overlay/)
+- [MagicBell Twilio Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-twilio-api-certification-overlay/)
+- [MagicBell Users Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-users-api-certification-overlay/)
+- [MagicBell Web Push Api Certification Overlay](https://apis.io/overlays/magicbell/magicbell-web-push-api-certification-overlay/)
+- …and 1 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [MagicBell — jsonschema rules](https://apis.io/rules/magicbell/magicbell-jsonschema-spectral-rules/)
+- [MagicBell API Rules](https://apis.io/rules/magicbell/magicbell-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Magicbell Domain Security](https://apis.io/security/magicbell/magicbell-domain-security/)
-- [Magicbell Trust Center](https://apis.io/security/magicbell/magicbell-trust-center/)
+- [MagicBell Authentication](https://apis.io/security/magicbell/magicbell-authentication/)
+- [MagicBell Domain Security](https://apis.io/security/magicbell/magicbell-domain-security/)
+- [MagicBell Trust Center](https://apis.io/security/magicbell/magicbell-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Magicbell Plans Pricing](https://apis.io/plans/magicbell/magicbell-plans-pricing/)
+- [MagicBell Plans Pricing](https://apis.io/plans/magicbell/magicbell-plans-pricing/)
+- [MagicBell Price Estimates](https://apis.io/plans/magicbell/magicbell-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Magicbell Rate Limits](https://apis.io/rate-limits/magicbell/magicbell-rate-limits/)
+- [MagicBell Rate Limits](https://apis.io/rate-limits/magicbell/magicbell-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Magicbell Finops](https://apis.io/finops/magicbell/magicbell-finops/)
+- [MagicBell Finops](https://apis.io/finops/magicbell/magicbell-finops/)
 
 ## Where to find this API
 
@@ -194,26 +266,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.magicbell.com/)
 - [Documentation](https://www.magicbell.com/docs)
+- [Getting started](https://www.magicbell.com/docs/quick-start)
 - [Pricing](https://www.magicbell.com/pricing)
 - [Changelog](https://github.com/orgs/magicbell/discussions/categories/product-changelog)
 - [Blog](https://www.magicbell.com/blog)
+- [Security](https://www.magicbell.com/security)
+- [Compliance](https://www.magicbell.com/security)
+- [Terms of service](https://www.magicbell.com/terms-and-conditions)
+- [Privacy policy](https://www.magicbell.com/privacy-policy)
 - [GitHub](https://github.com/magicbell)
 - [Status](https://status.magicbell.com/)
 
 ## API Evangelist rating
 
-**Kin Score 40.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 48.2 |
+| Contract quality | 61.4 |
 | Contract governance | 23.5 |
-| Operational transparency | 34.2 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 26.3 |
+| Access clarity | 51.1 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 26.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,7 +301,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -238,8 +315,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.3** — Telecommunications
+**Regulatory alignment 13.3** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/magicbell/](https://apis.io/providers/magicbell/).
 
